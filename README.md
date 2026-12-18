@@ -1,4 +1,4 @@
-# KARANLIK KORİDOR: KAÇIŞ KORKU OYUNU
+# KARANLIK KORİDOR:KORKU OYUNU
 
 **Karanlık Koridor: Kaçış**, HTML, CSS ve JavaScript kullanılarak geliştirilmiş 2D bir korku ve hayatta kalma oyunudur.
 
